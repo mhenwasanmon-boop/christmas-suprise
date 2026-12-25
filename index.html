@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Christmas Memories</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#160b12,#401827,#10090d);color:#fff0dc;font-family:Georgia,serif}
+main{max-width:850px;margin:auto;padding:24px 16px 60px}.panel{background:#211018eF;border:1px solid #c49b60;border-radius:20px;padding:24px;margin:18px 0;box-shadow:0 12px 40px #0006}
+.center{text-align:center}.gold{color:#e8c77b}h1{font-size:clamp(38px,8vw,64px);font-weight:normal;margin:10px 0}h2{color:#e8c77b;font-weight:normal}
+p{line-height:1.7;color:#ddc9c2}.pin{display:block;width:100%;padding:14px;background:#10090d;border:1px solid #bd8d78;border-radius:10px;color:white;text-align:center;font-size:24px;letter-spacing:8px}
+button{background:#d6ad68;color:#241019;border:0;border-radius:30px;padding:13px 22px;margin-top:12px;font-weight:bold;cursor:pointer}.error{color:#ff9ca9;min-height:22px}
+.hidden{display:none!important}.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.photos img{width:100%;height:250px;object-fit:cover;border-radius:12px;border:1px solid #9e6e65}.caption{text-align:center;color:#e8c77b;font-size:14px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}nav a{color:#f1d18d;border:1px solid #90606a;border-radius:30px;padding:9px 12px;text-decoration:none;font:12px Arial}
+.wish{white-space:pre-line;font-size:18px;line-height:1.8}.reason{background:#351a27;padding:14px;border-radius:12px;margin:10px 0;color:#ffe5c4}.final{font-size:clamp(24px,5vw,38px);line-height:1.5;color:#f1d18d}
+</style></head><body><main>
+<section id="lock" class="panel center" style="max-width:480px;margin:9vh auto">
+<div class="gold">A LITTLE CHRISTMAS SURPRISE</div><div style="font-size:48px">🔐</div>
+<h2 style="color:#f1d18d">For Win Ei Ei Hlaing</h2><p>Some memories and a Christmas wish, made just for you.</p>
+<input id="pin" class="pin" type="password" inputmode="numeric" maxlength="5" placeholder="•••••" aria-label="Five digit PIN">
+<button onclick="unlock()">Unlock my surprise ❤️</button><div id="error" class="error"></div>
+</section>
+<div id="gift" class="hidden">
+<header class="center" style="padding:38px 0 15px"><div class="gold">DECEMBER 25 · MADE WITH LOVE</div><h1>Merry Christmas</h1><h2>Win Ei Ei Hlaing</h2><p>This little page is made just for you. ♥</p></header>
+<nav><a href="#memories">Our Memories</a><a href="#wish">Christmas Wish</a><a href="#reasons">Reasons</a><a href="#forever">Final Note</a></nav>
+<section id="memories" class="panel"><h2>📸 Our Memories</h2><p>Some favourite moments that I want to keep close.</p>
+<div class="photos">
+<div><img src="memories/memory-1.webp" alt="Our outdoor memory"><div class="caption">Our outdoor memory ✨</div></div>
+<div><img src="memories/memory-2.webp" alt="A cosy moment together"><div class="caption">A cosy moment together ❤️</div></div>
+<div><img src="memories/memory-3.webp" alt="Another favourite memory"><div class="caption">Another favourite memory 🌟</div></div>
+</div></section>
+<section id="wish" class="panel"><h2>💌 Christmas Wish</h2><div class="wish">Merry Christmas, Win Ei Ei Hlaing. ❤️
+
+I hope your days are filled with happiness, peace, laughter, and beautiful moments. Thank you for being part of my life and for the memories we share.
+
+I wish you success in everything you do and many reasons to smile—not only at Christmas, but throughout the whole year.
+
+With love,
+Wa Thone Moe</div></section>
+<section id="reasons" class="panel"><h2>❤️ Reasons I Appreciate You</h2>
+<div class="reason">Your kindness makes ordinary days brighter.</div><div class="reason">I appreciate the time and memories we share.</div>
+<div class="reason">You inspire me to keep growing and doing my best.</div><div class="reason">Your smile brings happiness to special moments.</div>
+<div class="reason">I am grateful for the little things you do.</div><div class="reason">You are an important part of my story.</div></section>
+<section id="forever" class="panel center"><h2>🌟 One More Thing</h2><div class="final">May we keep making kind, happy memories—one beautiful moment at a time.</div><p>Merry Christmas, Win Ei Ei Hlaing. ♥</p></section>
+</div></main>
+<script>
+function unlock(){if(document.getElementById('pin').value==='24526'){document.getElementById('lock').classList.add('hidden');document.getElementById('gift').classList.remove('hidden');window.scrollTo(0,0)}else{document.getElementById('error').textContent='That PIN is not correct. Try again.';document.getElementById('pin').value=''}}
+document.getElementById('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+</script></body></html>
